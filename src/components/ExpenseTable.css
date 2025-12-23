@@ -1,0 +1,192 @@
+.table-section {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+  }
+  
+  .table-section h2 {
+    color: var(--primary-blue);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  
+  .expense-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+  }
+  
+  .expense-table thead {
+    background: linear-gradient(135deg, var(--light-blue-1) 0%, var(--light-blue-2) 100%);
+  }
+  
+  .expense-table th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: var(--text-primary);
+    border-bottom: 2px solid var(--border-color);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .expense-table th select {
+    font: inherit;
+    width: 100%;
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
+    padding: 0.5rem;
+    background: var(--white);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;
+  }
+  
+  .expense-table th select:hover {
+    border-color: var(--primary-blue);
+  }
+  
+  .expense-table th select:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+  }
+  
+  .expense-table tbody tr {
+    border-bottom: 1px solid var(--grey-medium);
+    transition: all 0.3s ease;
+    animation: slideIn 0.4s ease;
+  }
+  
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateX(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  .expense-table tbody tr.fade-out {
+    animation: fadeOutShrink 0.4s ease forwards;
+  }
+  
+  @keyframes fadeOutShrink {
+    from {
+      opacity: 1;
+      transform: scale(1);
+      max-height: 100px;
+    }
+    to {
+      opacity: 0;
+      transform: scale(0.95);
+      max-height: 0;
+      padding: 0;
+      margin: 0;
+    }
+  }
+  
+  .expense-table tbody tr:hover {
+    background: var(--light-blue-1);
+    transform: translateX(4px);
+  }
+  
+  .expense-table td {
+    padding: 1rem;
+    color: var(--text-primary);
+  }
+  
+  .expense-table tbody tr:last-child {
+    border-bottom: none;
+  }
+  
+  .expense-table tbody tr:last-child:hover {
+    background: transparent;
+    transform: none;
+  }
+  
+  .expense-table tbody tr:last-child th {
+    background: var(--light-blue-2);
+    font-weight: 700;
+    color: var(--text-primary);
+    border-top: 2px solid var(--primary-blue);
+  }
+  
+  .amount-column div {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .amount-column span {
+    flex: 1;
+  }
+  
+  .arrow {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    fill: var(--text-secondary);
+    padding: 0.25rem;
+    border-radius: 4px;
+  }
+  
+  .arrow:hover {
+    fill: var(--primary-blue);
+    background: var(--light-blue-1);
+    transform: scale(1.2);
+  }
+  
+  .arrow:active {
+    transform: scale(1);
+  }
+  
+  .arrow.active {
+    fill: var(--primary-blue);
+    background: var(--light-blue-2);
+  }
+  
+  .up-arrow {
+    margin-left: auto;
+  }
+  
+  .down-arrow {
+    margin-left: 0;
+  }
+  
+  @media (max-width: 640px) {
+    .table-section {
+      padding: 1.5rem;
+    }
+  
+    .expense-table th,
+    .expense-table td {
+      padding: 0.75rem 0.5rem;
+      font-size: 0.9rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .expense-table {
+      font-size: 0.85rem;
+    }
+  
+    .expense-table th,
+    .expense-table td {
+      padding: 0.5rem 0.25rem;
+    }
+  
+    .amount-column div {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.25rem;
+    }
+  }
+  
+  

@@ -1,0 +1,35 @@
+/* Main Container */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Expense Tracker Container */
+.expense-tracker {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.expense-form-wrapper {
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .expense-tracker {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  main {
+    padding: 1rem;
+  }
+}

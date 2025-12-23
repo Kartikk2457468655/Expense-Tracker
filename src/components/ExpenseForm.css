@@ -1,0 +1,53 @@
+.expense-form {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    height: fit-content;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .expense-form:hover {
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .expense-form h2 {
+    color: var(--primary-blue);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  
+  .add-btn {
+    width: 100%;
+    padding: 0.875rem;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .add-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 100%);
+  }
+  
+  .add-btn:active {
+    transform: translateY(0);
+  }
+  
+  @media (max-width: 640px) {
+    .expense-form {
+      padding: 1.5rem;
+    }
+  }
+  
+  
